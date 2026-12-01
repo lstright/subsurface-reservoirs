@@ -1,0 +1,23 @@
+{
+  "name": "GEOL 450 Subsurface Reservoirs",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "hostRequirements": { "cpus": 2 },
+  "containerEnv": {
+    "GEOL450_ROOT": "/workspaces/subsurface-reservoirs/course_data",
+    "MPLBACKEND": "module://matplotlib_inline.backend_inline"
+  },
+  "postCreateCommand": "pip install --no-cache-dir -r requirements.txt",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python", "ms-toolsai.jupyter"],
+      "settings": {
+        "python.defaultInterpreterPath": "/usr/local/bin/python",
+        "jupyter.askForKernelRestart": false,
+        "workbench.startupEditor": "readme"
+      }
+    },
+    "codespaces": {
+      "openFiles": ["docs/STUDENT_GUIDE.md"]
+    }
+  }
+}

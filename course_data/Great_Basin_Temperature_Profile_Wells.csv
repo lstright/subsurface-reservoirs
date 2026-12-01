@@ -1,0 +1,787 @@
+Company,Lease,County,State,Well Id,Lat,Lon,Elevation,Gradient,Depth
+Phillips,Nye County,Nye,NV,NY-10,38.155,-116.09,5075,2.8,380
+Phillips,Nye County,Nye,NV,NY-11,38.726667,-115.476667,5100,0,360
+Phillips,Nye County,Nye,NV,NY-12,38.205,-115.84,4960,0.8,0
+Phillips,Pancake Range,Nye,NV,PR-01,39.053333,-115.881667,7250,2.3,500
+Phillips,Nevada Recon,Elko,NV,EL-04,41.073333,-115.963333,6700,0,380
+Phillips,Deeth Area,Elko,NV,EL-05,41.056667,-115.261667,6000,4,110
+Phillips,Eureka,Eureka,NV,Eu-01,40.813333,-116.201667,5600,3.6,300
+Phillips,Eureka,Eureka,NV,Eu-02,40.833333,-116.205,5550,2.4,290
+Phillips,Eureka,Eureka,NV,Eu-03,40.726667,-116.253333,6400,1.1,260
+Chevron,Horseshoe Ranch,Eureka,NV,HSR-22,40.605,-116.465,4700,1.4,2500
+Chevron,Cresent Fault,Eureka,NV,CF-9-1,40.313333,-116.448333,5000,4.7,1076
+Phillips,Nevada Recon,Elko,NV,EL-01,40.571667,-115.873333,7250,1,400
+Phillips,Delcer Buttes,Elko,NV,EL-34,40.408333,-115.026667,6100,13,220
+Phillips,Delcer Buttes,Elko,NV,EL-35,40.378333,-115.028333,6550,3.4,300
+Phillips,Delcer Buttes,Elko,NV,EL-36,40.378333,-115.018333,6610,4.4,200
+Phillips,Delcer Buttes,Elko,NV,EL-37,40.388333,-115.01,6500,8.6,180
+Phillips,Delcer Buttes,Elko,NV,EL-38,40.396667,-114.996667,6400,10.6,288
+GTS,Ruby Valley,Elko,NV,RV-01,40.563333,-115.303333,6050,7.5,500
+GTS,Ruby Valley,Elko,NV,RV-02,40.563333,-115.29,6010,6.6,500
+GTS,Ruby Valley,Elko,NV,RV-03,40.563333,-115.275,5990,5,500
+GTS,Ruby Valley,Elko,NV,RV-04,40.56,-115.31,6100,6.5,500
+GTS,Ruby Valley,Elko,NV,RV-05,40.548333,-115.295,5990,6.5,144
+GTS,Ruby Valley,Elko,NV,RV-06,40.555,-115.308333,6060,7.4,500
+GTS,Ruby Valley,Elko,NV,RV-07,40.553333,-115.32,6170,7.6,492
+GTS,Ruby Valley,Elko,NV,RV-08,40.546667,-115.326667,6320,4.4,492
+GTS,Ruby Valley,Elko,NV,RV-10,40.546667,-115.316667,6065,6.7,439
+GTS,Ruby Valley,Elko,NV,RV-11,40.553333,-115.275,5975,4.5,500
+GTS,Ruby Valley,Elko,NV,RV-14,40.533333,-115.296667,5975,3.8,403
+GTS,Ruby Valley,Elko,NV,RV-16,40.536667,-115.276667,5975,4,500
+GTS,Ruby Valley,Elko,NV,RV-2201,40.553333,-115.311667,6080,7.4,1200
+GTS,Ruby Valley,Elko,NV,RV-2802,40.543333,-115.325,6140,6.3,1040
+Phillips,Temoak,Elko,NV,TE-01,40.593333,-115.713333,5500,3,750
+Phillips,Temoak,Elko,NV,TE-02,40.578333,-115.693333,5700,3.1,750
+Phillips,Temoak,Elko,NV,TE-03,40.545,-115.666667,5700,3.3,990
+Phillips,Temoak,Elko,NV,TE-04,40.548333,-115.778333,6000,4.8,1000
+Phillips,Temoak,Elko,NV,TE-05,40.538333,-115.71,5500,2.9,1000
+Phillips,Temoak,Elko,NV,TE-06,40.56,-115.721667,5500,2.8,800
+Phillips,Temoak,Elko,NV,TE-07,40.558333,-115.681667,5500,3.9,420
+Phillips,Temoak,Elko,NV,TE-08,40.593333,-115.695,5500,3.4,790
+LA Land,Steptoe Valley,White,Pine,LL&E-1,39.868333,-114.858333,6410,2,6410
+Phillips(?),Texas Spring,Elko,NV,4566-31-1,41.743333,-114.558333,5900,3.2,310
+Phillips,Nevada Recon,Elko,NV,EL-02,41.605,-116.028333,6500,2.6,760
+Phillips,Nevada Recon,Elko,NV,EL-03,41.573333,-115.158333,6420,0,300
+Phillips,Deeth Area,Elko,NV,EL-06,41.575,-115.178333,6350,27,180
+Phillips,Deeth Area,Elko,NV,EL-07,41.725,-115.736667,6950,3.5,164
+Phillips,Owyhee Recon,Elko,NV,EL-08,41.84,-115.87,6600,2.2,540
+Phillips,Owyhee Recon,Elko,NV,EL-10,41.84,-115.96,6250,1.8,86
+Phillips,Owyhee Recon,Elko,NV,EL-11,41.865,-115.853333,6375,0,66
+Phillips,Owyhee Recon,Elko,NV,EL-12,41.811667,-115.9,6150,3,66
+Phillips,Owyhee Recon,Elko,NV,EL-14,41.811667,-115.98,6000,1,164
+Phillips,Owyhee Recon,Elko,NV,EL-15,41.84,-115.96,5760,2.2,825
+Phillips(?),Texas Spring,Elko,NV,FW-03,41.771667,-114.553333,6700,2.3,400
+Amax,Tuscarora,Elko,NV,NV66-5,41.455,-116.16,5800,2,1115
+Union,Blue Clay,Pershing,NV,53-08,40.656667,-118.17,4205,5,500
+Union,Blue Clay,Pershing,NV,58-12,40.653333,-118.206667,4150,5,500
+Phillips,Adobe Valley,Pershing,NV,A-01,40.15,-118.935,3950,4.8,200
+Phillips,Adobe Valley,Pershing,NV,A-02,40.236667,-118.896667,3950,5.2,300
+Phillips,Adobe Valley,Pershing,NV,A-03,40.22,-118.915,3850,14.4,300
+Phillips,Adobe Valley,Pershing,NV,A-04,40.2,-118.928333,3850,13.1,300
+Phillips,Adobe Valley,Pershing,NV,A-05,40.22,-118.925,3850,7.6,670
+Phillips,Adobe Valley,Pershing,NV,A-06,40.216667,-118.896667,3850,16.7,420
+Phillips,Adobe Valley,Pershing,NV,A-07,40.228333,-118.915,3850,9.2,860
+Phillips,Adobe Valley,Pershing,NV,A-08,40.215,-118.951667,3850,5.8,260
+Phillips,Adobe Valley,Pershing,NV,A-09,40.25,-118.953333,3850,7.2,260
+Phillips,Adobe Valley,Pershing,NV,A-10,40.171667,-118.94,3900,7.2,300
+Phillips,Adobe Valley,Pershing,NV,AV-ST-1,40.225,-118.915,3850,0,1804
+Phillips,Humboldt House,Pershing,NV,Campbell E-2,40.55,-118.248333,4800,10,8055
+Phillips,Dry Lake,Pershing,NV,DL-01,40.32,-119.043333,4500,2.8,300
+Phillips,Dry Lake,Pershing,NV,DL-02,40.256667,-119.093333,5500,1.7,300
+Phillips,Dry Lake,Pershing,NV,DL-03,40.311667,-119.13,4550,2.9,300
+Phillips,Dry Lake,Pershing,NV,DL-04,40.385,-119.241667,5100,2,200
+Phillips,Dry Lake,Pershing,NV,DL-05,40.296667,-119.231667,4500,3.1,300
+Phillips,Dry Lake,Pershing,NV,DL-06,40.401667,-119.126667,4410,3,260
+Phillips,Dry Lake,Pershing,NV,DL-07,40.553333,-119.128333,4550,3.5,300
+Phillips,Dry Lake,Pershing,NV,DL-08,40.578333,-119.213333,4800,2.8,300
+Phillips,Dry Lake,Pershing,NV,DL-09,40.576667,-119.186667,4900,1.6,247
+Phillips,Dry Lake,Pershing,NV,DL-10,40.406667,-119.025,4380,2.2,297
+Phillips,Dry Lake,Pershing,NV,DL-11,40.416667,-118.925,4200,3,298
+Phillips,Dry Lake,Pershing,NV,DL-12,40.571667,-118.9,4950,2,298
+Phillips,Dry Lake,Pershing,NV,DL-13,40.656667,-118.863333,4700,3.2,295
+Phillips,Dry Lake,Pershing,NV,DL-14,40.526667,-118.725,5000,2.5,245
+Phillips,Dry Lake,Pershing,NV,DL-15,40.64,-118.726667,5000,3.1,295
+Phillips,Dry Lake,Pershing,NV,DL-16,40.171667,-119.166667,5750,5.8,300
+Phillips,Dry Lake,Pershing,NV,DL-17,40.218333,-119.195,5200,8,300
+Phillips,Dry Lake,Pershing,NV,DL-18,40.491667,-119.02,4850,4.2,300
+Phillips,Dry Lake,Pershing,NV,DL-19,40.596667,-119.088333,5000,2.9,300
+Phillips,Dry Lake,Pershing,NV,DL-20,40.738333,-118.973333,4400,8,300
+Phillips,Dry Lake,Pershing,NV,DL-21,40.753333,-118.746667,4400,3.8,300
+Phillips,Eugene Mts.,Pershing,NV,EM-01,40.745,-118.603333,5250,1.4,300
+Phillips,Eugene Mts.,Pershing,NV,EM-02,40.811667,-118.478333,5850,2,120
+Phillips,Eugene Mts.,Humboldt,NV,EM-03,40.896667,-118.396667,4250,5.3,300
+Phillips,Eugene Mts.,Pershing,NV,EM-04,40.811667,-118.363333,4200,3.3,300
+Phillips,Eugene Mts.,Pershing,NV,EM-05,40.811667,-118.278333,4500,2.9,280
+Phillips,Eugene Mts.,Humboldt,NV,EM-06,40.911667,-118.266667,4170,3.1,300
+Phillips,Eugene Mts.,Humboldt,NV,EM-07,40.906667,-118.143333,4390,1.7,220
+Phillips,Humboldt House,Pershing,NV,HH-ST-2,40.58,-118.263333,4250,2.2,420
+Phillips,Granite Mtn.,Pershing,NV,KY-11-14,40.31,-117.903333,4130,4.4,500
+Phillips,Granite Mtn.,Pershing,NV,KY-23-01,40.373333,-117.901667,4170,6,500
+Phillips,Granite Mtn.,Pershing,NV,KY-23-02,40.366667,-117.89,4230,3.9,500
+Phillips,Granite Mtn.,Pershing,NV,KY-26-20,40.36,-117.9,4160,4.5,500
+Phillips,Granite Mtn.,Pershing,NV,KY-31-05,40.348333,-117.858333,4480,2.3,500
+Phillips,Granite Mtn.,Pershing,NV,KY-35-09,40.343333,-117.898333,4145,3.6,500
+Phillips,Granite Mtn.,Pershing,NV,KY-5-06,40.33,-117.851667,4530,1.6,500
+Phillips,Lantern,Pershing,NV,L-02,40.258333,-118.353333,5000,1.7,600
+Phillips,Lantern,Pershing,NV,L-08,40.736667,-118.631667,5200,2.7,480
+Phillips,Lantern,Pershing,NV,L-10,40.743333,-118.631667,4900,1.8,600
+Phillips,Nightingale,Pershing,NV,NI-01,40.205,-119.148333,5600,3.3,210
+Phillips,Nightingale,Pershing,NV,NI-02,40.231667,-119.136667,4700,1.3,180
+Phillips,Nightingale,Pershing,NV,NI-03,40.193333,-119.178333,6000,3.3,300
+Phillips,Nightingale,Pershing,NV,NI-04,40.205,-119.231667,5050,2.4,160
+Phillips,Nightingale,Pershing,NV,NI-05,40.22,-119.22,5000,5.9,300
+Phillips,Nightingale,Pershing,NV,NI-06,40.248333,-119.213333,5000,2.5,300
+Phillips,Pershing Co.,Pershing,NV,P-01,40.751667,-118.646667,4900,2.6,400
+Phillips,Pershing Co.,Pershing,NV,P-05,40.853333,-117.945,4580,14.8,300
+Phillips,Rose Creek,Pershing,NV,P-06,40.84,-117.953333,4600,12.1,380
+Phillips,Rochester,Pershing,NV,P-08,40.288333,-118.133333,5400,1.6,180
+Phillips,Rochester,Pershing,NV,R-203,40.293333,-118.15,6800,1.4,340
+Phillips,Rochester,Pershing,NV,R-230,40.291667,-118.158333,6700,2.5,300
+Phillips,Trinity Mountains,Pershing,NV,T-37,40.221667,-118.886667,4000,5.1,280
+Phillips,Trinity Mountains,Pershing,NV,T-38,40.241667,-118.935,3850,15.6,300
+Phillips,Trinity Mountains,Pershing,NV,T-39,40.233333,-119,3950,4.6,290
+Phillips,Trinity Mountains,Pershing,NV,T-40,40.293333,-118.983333,3850,4.3,299
+Phillips,Trinity Mountains,Pershing,NV,T-41,40.26,-118.88,3950,3.4,300
+Supron,Brady North,Churchill,NV,13-01,39.855,-119.01,4400,5,1682
+Supron,Brady South,Churchill,NV,36-01,39.723333,-119.015,4200,3,1641
+AMAX,McCoy,Churchill,NV,864-19,39.901667,-117.446667,5160,2.6,155
+AMAX,McCoy,Churchill,NV,864-20,39.868333,-117.438333,5304,1.8,155
+AMAX,McCoy,Churchill,NV,864-21,39.82,-117.5,5500,3.8,155
+AMAX,McCoy,Churchill,NV,864-23,39.903333,-117.478333,5000,5.1,155
+AMAX,McCoy,Churchill,NV,864-24,39.903333,-117.49,4880,9.9,155
+AMAX,McCoy,Churchill,NV,864-25,39.891667,-117.505,4749,6.4,155
+AMAX,McCoy,Churchill,NV,864-26,39.901667,-117.57,4360,0.9,155
+AMAX,McCoy,Churchill,NV,864-27,39.881667,-117.546667,4460,6.2,155
+AMAX,McCoy,Churchill,NV,864-28,39.875,-117.531667,4560,23.3,155
+AMAX,McCoy,Churchill,NV,864-29,39.871667,-117.506667,4800,4.2,155
+AMAX,McCoy,Churchill,NV,864-31,39.858333,-117.538333,4720,5.6,155
+AMAX,McCoy,Churchill,NV,864-33,39.853333,-117.51,5120,15,120
+AMAX,McCoy,Churchill,NV,864-34,39.833333,-117.506667,5240,11.8,295
+AMAX,McCoy,Pershing,NV,864-39,39.823333,-117.531667,5160,5.5,155
+AMAX,McCoy,Churchill,NV,864-41,39.813333,-117.531667,5440,4.8,157
+AMAX,McCoy,Churchill,NV,864-46,39.793333,-117.516667,5560,15.1,112
+AMAX,McCoy,Churchill,NV,864-47,39.785,-117.5,5798,23.5,171
+AMAX,McCoy,Churchill,NV,864-48,39.793333,-117.486667,5818,12.8,157
+AMAX,McCoy,Churchill,NV,864-49,39.768333,-117.501667,5958,8.7,157
+AMAX,McCoy,Churchill,NV,864-50,39.768333,-117.533333,5740,7.9,157
+AMAX,McCoy,Churchill,NV,864-51,39.79,-117.535,5576,5.8,111
+AMAX,McCoy,Churchill,NV,864-52,39.746667,-117.568333,5440,2.8,157
+AMAX,McCoy,Churchill,NV,864-53,39.883333,-117.495,4870,6.2,157
+AMAX,McCoy,Churchill,NV,864-54,39.843333,-117.661667,4602,2.7,95
+AMAX,McCoy,Churchill,NV,864-62,39.843333,-117.661667,4602,2,2034
+AMAX,McCoy,Churchill,NV,864-65,39.788333,-117.481667,6000,0,1970
+AMAX,McCoy,Churchill,NV,864-83,39.815,-117.525,5278,8.8,492
+AMAX,McCoy,Churchill,NV,864-84,39.868333,-117.493333,4940,15.1,190
+AMAX,McCoy,Churchill,NV,864-85,39.865,-117.493333,5050,9.5,106
+AMAX,McCoy,Churchill,NV,864-86,39.866667,-117.491667,5070,6.5,131
+Phillips,Desert Peak,Churchill,NV,B-02,39.833333,-119.033333,4100,3.1,490
+Phillips,Desert Peak,Churchill,NV,B-03,39.87,-119.041667,4200,4.1,500
+Phillips,BV Hills,Pershing,NV,BV ST#1,40.083333,-118.001667,4220,4,1180
+Phillips,Dry Lake,Churchill,NV,DL-22,39.916667,-119.06,4490,9.3,300
+GRI,Dixie Valley,Churchill,NV,DV-401,39.976667,-117.823333,3440,4.1,1880
+GRI,Dixie Valley,Churchill,NV,EDV-1,39.991667,-117.701667,3705,4.6,1410
+GRI,Dixie Valley,Churchill,NV,EDV-2,39.973333,-117.715,3625,3.8,998
+GRI,Dixie Valley,Churchill,NV,EDV-3,39.961667,-117.72,3665,3.6,1420
+Phillips,Fireball Ridge,Churchill,NV,FR-01,39.888333,-119.125,4300,4.1,300
+Phillips,Fireball Ridge,Churchill,NV,FR-02,39.84,-119.116667,5000,4.4,290
+Phillips,Fireball Ridge,Churchill,NV,FR-03,39.901667,-119.105,4700,6.9,300
+Phillips,Fireball Ridge,Churchill,NV,FR-04,39.886667,-119.093333,6000,5.3,300
+Phillips,Fireball Ridge,Churchill,NV,FR-05,39.976667,-119.05,4800,6.1,300
+Phillips,Fireball Ridge,Churchill,NV,FR-06,39.915,-119.088333,5600,8.1,300
+Phillips,Fireball Ridge,Churchill,NV,FR-07,39.938333,-119.048333,5600,4.6,300
+Phillips,Fireball Ridge,Churchill,NV,FR-08,39.956667,-119.013333,4800,3.2,300
+Phillips,Fireball Ridge,Churchill,NV,FR-09,39.956667,-119.015,4750,1.1,260
+Phillips,Fireball Ridge,Churchill,NV,FR-10,39.94,-119.016667,4700,3.2,300
+Phillips,Granite Springs,Churchill,NV,GS-01,39.971667,-119.03,4775,7.4,300
+Phillips,Granite Springs,Churchill,NV,GS-03,40.003333,-119.066667,5000,7.5,300
+Phillips,Granite Springs,Churchill,NV,GS-04,39.983333,-119.041667,4700,5.7,300
+Phillips,Granite Springs,Churchill,NV,GS-05,39.983333,-119.011667,4680,6.8,300
+Phillips,Granite Springs,Churchill,NV,GS-06,39.961667,-119.068333,4740,3.2,300
+Phillips,Granite Springs,Churchill,NV,GS-07,39.961667,-119.056667,4670,3.2,240
+Phillips,Fallon,Churchill,NV,HOEING-ST-1,39.583333,-118.843333,3950,3.5,1984
+Phillips,Granite Mtn.,Pershing,NV,KY-14-15,40.291667,-117.901667,4130,4.1,380
+Phillips,Granite Mtn.,Pershing,NV,KY-23-16,40.283333,-117.905,4120,3.7,500
+Phillips,Antelope Valley,Lander,NV,LA-06,39.838333,-117.475,5500,1.8,190
+Phillips,Antelope Valley,Lander,NV,LA-07,39.815,-117.52,5800,8.4,490
+Phillips,Lander Co.,Lander,NV,LA-09,39.79,-117.348333,5400,2.2,400
+Phillips,North Valley,Washoe,NV,N-21,39.84,-119.258333,4100,7.5,300
+Phillips,North Valley,Churchill,NV,N-01,39.895,-119.16,4600,5.3,290
+Phillips,North Valley,Washoe,NV,N-02,39.896667,-119.188333,5200,8,300
+Phillips,North Valley,Washoe,NV,N-03,39.88,-119.216667,4800,10.4,300
+Phillips,North Valley,Washoe,NV,N-04,39.911667,-119.216667,5200,14.1,300
+Phillips,North Valley,Washoe,NV,N-05,39.795,-119.295,4100,0,200
+Phillips,North Valley,Washoe,NV,N-06,39.935,-119.293333,5200,2.4,260
+Phillips,North Valley,Washoe,NV,N-07,39.985,-119.225,5000,4.4,300
+Phillips,North Valley,Washoe,NV,N-08,39.851667,-119.233333,4900,6.6,300
+Phillips,North Valley,Washoe,NV,N-09,39.883333,-119.238333,5000,8.5,280
+Phillips,North Valley,Washoe,NV,N-10,39.901667,-119.225,5000,15,300
+Phillips,North Valley,Washoe,NV,N-11,39.921667,-119.211667,5400,5.6,220
+Phillips,North Valley,Washoe,NV,N-12,39.908333,-119.216667,5200,15.5,980
+Phillips,North Valley,Washoe,NV,N-13,39.955,-119.275,4700,2.3,300
+Phillips,North Valley,Washoe,NV,N-14,39.948333,-119.263333,4800,3.8,300
+Phillips,North Valley,Washoe,NV,N-15,39.958333,-119.263333,4400,7.4,300
+Phillips,North Valley,Washoe,NV,N-16,39.955,-119.236667,4600,2.6,300
+Phillips,North Valley,Washoe,NV,N-17,39.968333,-119.253333,4600,6.8,300
+Phillips,North Valley,Washoe,NV,N-18,39.92,-119.25,5000,5.3,300
+Phillips,North Valley,Washoe,NV,N-19,39.89,-119.286667,4600,8.9,300
+Phillips,North Valley,Washoe,NV,N-20,39.891667,-119.258333,4700,14.4,300
+Phillips,North Valley,Washoe,NV,N-22,39.861667,-119.251667,4300,10,300
+Phillips,North Valley,Churchill,NV,N-23,39.918333,-119.198333,5200,12,300
+Phillips,North Valley,Washoe,NV,N-24,39.883333,-119.21,4900,12.3,300
+Phillips,North Valley,Washoe,NV,N-25,39.891667,-119.205,5100,13.2,300
+Phillips,North Valley,Churchill,NV,N-26,39.915,-119.181667,4900,6.4,300
+Phillips,North Valley,Churchill,NV,N-27,39.875,-119.175,4700,5.1,300
+Phillips,North Valley,Churchill,NV,N-28,39.928333,-119.186667,5000,2.9,300
+Phillips,North Valley,Washoe,NV,N-29,39.821667,-119.261667,4300,4.8,300
+Phillips,North Valley,Washoe,NV,N-30,39.853333,-119.31,4200,3.6,300
+Phillips,North Valley,Washoe,NV,N-31,39.875,-119.276667,4400,6.4,300
+Phillips,North Valley,Washoe,NV,N-32,39.875,-119.311667,4300,3.7,300
+Phillips,North Valley,Washoe,NV,N-33,39.825,-119.313333,4200,0,300
+Phillips,North Valley,Washoe,NV,NV-ST-1,39.905,-119.216667,5300,0,1810
+Phillips,North Valley,Washoe,NV,NV-ST-2,39.896667,-119.248333,4900,0,1990
+Phillips,Soda Lake,Churchill,NV,Orwitz ST,39.615,-118.828333,3900,6,1286
+Phillips,Pleasant Valley,Pershing,NV,P-02,40.19,-117.72,4200,5.5,470
+Phillips,Dixie Valley,Pershing,NV,P-03,40.14,-117.675,3900,1.4,400
+Phillips,Pleasant Valley,Pershing,NV,P-04,40.28,-117.633333,4700,2.2,375
+Phillips,Rochester,Pershing,NV,R-167,40.04,-118.151667,6400,1.6,300
+Phillips,Trinity Mountains,Pershing,NV,T-55,40.031667,-119.038333,5480,3.6,300
+Phillips,Trinity Mountains,Washoe,NV,T-68,39.986667,-119.29,4100,2.2,230
+Phillips,Trinity Mountains,Washoe,NV,T-69,39.916667,-119.331667,4000,5.4,300
+Phillips,Granite Springs,Pershing,NV,T-70,40.085,-119.098333,5600,1,250
+AMAX,McCoy,Churchill,NV,864-40,39.313333,-117.49,5775,14.1,144
+Phillips,Smith Creek Valley,Lander,NV,Drumm East,39.406667,-117.438333,6150,0,70
+Phillips,Smith Creek Valley,Lander,NV,LA-12,39.48,-117.475,6200,0,120
+Phillips,Smith Creek Valley,Lander,NV,LA-17,39.511667,-117.473333,6200,1,130
+Phillips,Southern Pacific,Pershing,NV,SP-14,40.395,-118.691667,4520,6.5,300
+Phillips,Southern Pacific,Pershing,NV,SP-55,40.23,-118.658333,4925,8,300
+Phillips,Southern Pacific,Pershing,NV,SP-56,40.158333,-118.568333,4120,1.2,300
+Phillips,Southern Pacific,Pershing,NV,SP-57,40.148333,-118.631667,4440,8.6,287
+Phillips,Southern Pacific,Pershing,NV,SP-71,40.16,-118.62,4560,7.1,300
+Phillips,Southern Pacific,Pershing,NV,SP-78,40.225,-118.615,4540,6.6,235
+Phillips,Southern Pacific,Pershing,NV,SP-79,40.196667,-118.61,4560,2.1,300
+Getty,Colado Area,Pershing,NV,USL-IGH-2,40.225,-118.125,4200,6,1131
+Phillips,Fallon NAS,Churchill,NV,Hole-23,39.405,-118.671667,3923,6.1,440
+Phillips,Southern Pacific,Pershing,NV,SP-11,40.086667,-118.745,5640,6.5,300
+Phillips,Fallon NAS,Churchill,NV,Hole-24,39.38,-118.663333,3919,12.9,432
+Phillips,Fallon NAS,Churchill,NV,Hole-30,39.458333,-118.705,3936,5.5,505
+Phillips,Fallon NAS,Churchill,NV,Hole-32,39.348333,-118.875,3940,4.2,495
+Phillips,Fallon NAS,Churchill,NV,Hole-33,39.371667,-118.871667,3950,5.3,317
+Phillips,Fallon NAS,Churchill,NV,Hole-37,39.356667,-118.928333,4120,4.4,500
+Phillips,Southern Pacific,Pershing,NV,SP-09,40.043333,-118.911667,4180,4.1,300
+Phillips,Southern Pacific,Pershing,NV,SP-10,40.013333,-118.851667,4305,3.3,260
+Phillips,Southern Pacific,Pershing,NV,SP-15,40.27,-118.785,4955,5.2,300
+Phillips,Southern Pacific,Pershing,NV,SP-17,40.305,-118.701667,4955,1.7,300
+Phillips,Southern Pacific,Churchill,NV,SP-26,39.868333,-119.125,4840,4.7,300
+Phillips,Southern Pacific,Churchill,NV,SP-27,39.925,-119.071667,4540,6.1,300
+Phillips,Southern Pacific,Churchill,NV,SP-31,39.911667,-119.138333,4780,4.9,300
+Phillips,Southern Pacific,Churchill,NV,SP-32,39.908333,-119.061667,4390,4.5,300
+Phillips,Southern Pacific,Churchill,NV,SP-33,39.93,-119.07,4500,5.5,300
+Phillips,Southern Pacific,Washoe,NV,SP-34,39.648333,-119.256667,4160,1.6,300
+Phillips,Southern Pacific,Churchill,NV,SP-38,39.953333,-119.158333,5120,4.1,300
+Phillips,Southern Pacific,Pershing,NV,SP-42,40.028333,-118.886667,4170,5.4,200
+Phillips,Southern Pacific,Pershing,NV,SP-43,40.111667,-118.848333,4410,4.4,270
+Phillips,Southern Pacific,Pershing,NV,SP-46,40.145,-118.858333,4250,4.3,300
+Phillips,Southern Pacific,Pershing,NV,SP-47,40.166667,-118.8,4725,2.1,300
+Phillips,Southern Pacific,Pershing,NV,SP-48,40.215,-118.855,4135,4.7,300
+Phillips,Southern Pacific,Pershing,NV,SP-50,40.246667,-118.875,3970,1.7,280
+Phillips,Southern Pacific,Pershing,NV,SP-51,40.291667,-118.856667,4035,1.8,300
+Phillips,Southern Pacific,Pershing,NV,SP-52,40.365,-118.776667,4315,5.6,245
+Phillips,Southern Pacific,Pershing,NV,SP-53,40.378333,-118.72,4485,5.4,280
+Phillips,Southern Pacific,Pershing,NV,SP-54,40.31,-118.758333,4790,5.1,298
+Phillips,Southern Pacific,Pershing,NV,SP-59,40.083333,-118.693333,4560,3.4,300
+Phillips,Southern Pacific,Pershing,NV,SP-60,40.048333,-118.721667,4720,11.7,215
+Phillips,Southern Pacific,Pershing,NV,SP-61,40.016667,-118.756667,5150,5.1,280
+Phillips,Southern Pacific,Pershing,NV,SP-62,40.046667,-118.7,4480,7.2,300
+Phillips,Southern Pacific,Pershing,NV,SP-65,40.056667,-118.728333,4800,6.7,270
+Phillips,Southern Pacific,Pershing,NV,SP-66,40.056667,-118.726667,5380,6.8,300
+Phillips,Southern Pacific,Pershing,NV,SP-80,40.276667,-118.726667,5330,5.8,269
+Phillips,Trinity Mountains,Pershing,NV,T-11,40.101667,-118.933333,4100,2.6,300
+Phillips,Trinity Mountains,Churchill,NV,T-134,39.96,-119.031667,4800,3.1,280
+Phillips,Trinity Mountains,Pershing,NV,T-137,40.181667,-118.99,4000,1.9,300
+Phillips,Trinity Mountains,Churchill,NV,T-14,39.945,-119.093333,4600,5.1,280
+Phillips,Trinity Mountains,Churchill,NV,T-16,39.863333,-119.16,4650,4.9,260
+Phillips,Trinity Mountains,Pershing,NV,T-32,40.135,-118.978333,4000,2.3,259
+Phillips,Trinity Mountains,Pershing,NV,T-33,40.17,-118.855,4200,4.5,300
+Phillips,Trinity Mountains,Pershing,NV,T-36,40.203333,-118.841667,4300,7,160
+Phillips,Trinity Mountains,Pershing,NV,TM-101,40.033333,-119.013333,4610,5.6,340
+Phillips,Trinity Mountains,Pershing,NV,TM-102,40.02,-119.02,4800,5.3,560
+Phillips,Trinity Mountains,Pershing,NV,TM-106,40.018333,-118.995,4300,5.8,460
+Phillips,Adobe Valley,Pershing,NV,TM-46,40.266667,-118.953333,3850,5.8,300
+Phillips,Adobe Valley,Pershing,NV,TM-48,40.316667,-118.916667,3950,16.2,300
+Phillips,Granite Springs,Churchill,NV,TM-52,39.981667,-119.113333,5050,2.8,440
+Phillips,Trinity Mountains,Pershing,NV,TM-56,40.013333,-119.013333,5620,5.5,900
+Phillips,Trinity Mountains,Churchill,NV,TM-57,39.985,-119.043333,4710,8.4,300
+Phillips,Trinity Mountains,Churchill,NV,TM-65,39.95,-119.201667,6000,2.4,150
+Phillips,Trinity Mountains,Washoe,NV,TM-67,39.965,-119.251667,4500,9.6,230
+Phillips,Trinity Mountains,Churchill,NV,TM-72,39.896667,-119.125,4800,6.6,300
+Phillips,Trinity Mountains,Churchill,NV,TM-98,39.975,-119.03,4675,6.9,410
+Phillips,Trinity Mountains,Churchill,NV,TM-99,39.98,-119.02,4650,6.5,600
+Phillips,Antelope Wash,Lander,NV,LA-08,39.706667,-117.333333,5800,4.1,165
+Phillips,Reese River Valley,Lander,NV,LA-11,39.343333,-117.336667,6000,5.6,150
+Phillips,Eugene Mts.,Humboldt,NV,EM-08,41.01,-118.278333,4100,2.9,300
+Phillips,Eugene Mts.,Humboldt,NV,EM-09,40.998333,-118.186667,4150,2.2,210
+Phillips,Eugene Mts.,Humboldt,NV,EM-10,41.068333,-118.173333,4100,6,300
+Phillips,Eugene Mts.,Humboldt,NV,EM-11,41.15,-118.123333,4180,3.3,300
+Phillips,Eugene Mts.,Humboldt,NV,EM-12,41.071667,-117.895,4170,3.7,300
+Phillips,Eugene Mts.,Humboldt,NV,EM-13,41.108333,-118.041667,4550,3.5,240
+Phillips,Eugene Mts.,Humboldt,NV,EM-14,41.16,-117.925,4500,2.6,300
+Phillips,Battle Mountain,Humboldt,NV,LTH-1,40.84,-117.2,4600,24.4,100
+Phillips,Battle Mountain,Humboldt,NV,LTH-2,40.578333,-117.21,6200,0,60
+Phillips,Battle Mountain,Humboldt,NV,LTH-3,40.83,-117.22,4700,5,105
+Phillips,Battle Mountain,Humboldt,NV,LTH-4,40.825,-117.21,4600,4.9,180
+Phillips,Carico Lake Valley,Lander,NV,Filippini,40.046667,-116.916667,6000,0,88
+Phillips,Reese River Valley,Lander,NV,LA-01,40.068333,-117.153333,4900,2,135
+Phillips,Bald Mt.,Lander,NV,LA-02,40.051667,-116.74,7100,1,400
+Phillips,Nevada Recon,Lander,NV,LA-03,40.408333,-116.901667,7000,2.3,160
+Phillips,Reese River Valley,Lander,NV,LA-04,39.905,-117.14,5400,11.3,290
+Phillips,Reese River Valley,Lander,NV,LA-05,39.905,-117.136667,5400,12.7,270
+Phillips,Reese River,Lander,NV,LK-114,39.915,-117.098333,5300,13.3,75
+Phillips,Reese River,Lander,NV,LK-119,39.851667,-117.171667,6080,5.5,470
+Phillips,Reese River,Lander,NV,LK-120,39.863333,-117.175,5950,4.1,500
+Phillips,Reese River,Lander,NV,LK-123,39.856667,-117.161667,6075,5.4,400
+Phillips,Reese River,Lander,NV,LK-23,39.886667,-117.145,5720,14.4,298
+Phillips,Reese River,Lander,NV,LK-32,39.866667,-117.158333,5900,6.1,250
+Phillips,Reese River,Lander,NV,LK-36,39.888333,-117.143333,5600,18.9,500
+Phillips,Reese River,Lander,NV,LK-38,39.89,-117.15,5580,0,450
+Phillips,Reese River,Lander,NV,LK-39,39.893333,-117.153333,5560,32.3,280
+Phillips,Reese River,Lander,NV,LK-42,39.885,-117.155,5550,14.3,280
+Phillips,Reese River,Lander,NV,LK-44,39.888333,-117.158333,5550,16,270
+Phillips,Reese River,Lander,NV,LK-45,39.873333,-117.15,5830,10.4,330
+Phillips,Reese River,Lander,NV,LK-47,39.878333,-117.155,5700,15.8,290
+Phillips,Reese River,Lander,NV,LK-53,39.905,-117.143333,5370,11.1,340
+Phillips,Reese River,Lander,NV,LK-55,39.896667,-117.145,5500,10.5,340
+Phillips,Reese River,Lander,NV,LK-56,39.895,-117.145,5600,14,340
+Phillips,Reese River,Lander,NV,LK-57,39.893333,-117.143333,5550,22.8,140
+Phillips,Reese River,Lander,NV,LK-58,39.91,-117.138333,5300,10.7,360
+Phillips,Reese River,Lander,NV,LK-60,39.906667,-117.135,5350,13.8,280
+Phillips,Reese River,Lander,NV,LK-61,39.903333,-117.133333,5400,15.7,300
+Phillips,Reese River,Lander,NV,LK-62,39.901667,-117.133333,5450,16.6,210
+Phillips,Reese River,Lander,NV,LK-63,39.895,-117.153333,5460,21.6,300
+Phillips,Reese River,Lander,NV,LK-70,39.913333,-117.111667,5300,15.7,90
+Phillips,Reese River,Lander,NV,LK-72,39.915,-117.103333,5350,8.3,300
+Phillips,Reese River,Lander,NV,LK-74,39.918333,-117.108333,5220,8.3,360
+Phillips,Reese River,Lander,NV,LK-90,39.876667,-117.16,5750,10.2,290
+Phillips,Reese River,Lander,NV,LK-92,39.871667,-117.163333,5750,7.1,300
+Phillips,Reese River,Lander,NV,LK-98,39.881667,-117.153333,5650,9.2,280
+Phillips,Cresent Valley,Lander,NV,Windmill,40.183333,-116.633333,4850,0,111
+Phillips,Lander Co.,Lander,NV,LA-13,39.458333,-117.103333,6250,2.3,150
+Phillips,Toiyabe Range,Lander,NV,LA-14,39.418333,-116.973333,6600,0.7,360
+Phillips,Reese River Valley,Lander,NV,LA-15,39.515,-117.085,6200,1.8,400
+Phillips,Big Smoky Valley,Lander,NV,LA-16,39.383333,-116.808333,5800,3.7,190
+Phillips,Shoshone Range,Lander,NV,LA-18,39.61,-117.255,6150,4,220
+Phillips,Reese River Valley,Lander,NV,LA-19,39.508333,-117.13,5750,2.3,100
+Phillips,Big Smoky Valley,Lander,NV,LA-20,39.38,-116.836667,5650,4.2,97
+Phillips,Big Smoky Valley,Lander,NV,LA-21,39.361667,-116.826667,5700,8.8,176
+Phillips,Big Smoky Valley,Lander,NV,LA-22,39.348333,-116.83,5700,1.7,210
+Phillips,Lander Co.,Lander,NV,LA-23,39.481667,-117.268333,5800,12,170
+Phillips,Owyhee Recon,Elko,NV,EL-17,41.728333,-116.886667,5300,2.8,500
+Phillips,Owyhee Recon,Elko,NV,EL-18,41.826667,-116.956667,5380,2.5,230
+Phillips,Owyhee Recon,Elko,NV,EL-19,41.553333,-116.628333,5470,1.7,230
+Phillips,Owyhee Recon,Elko,NV,EL-20,41.54,-116.855,5400,4.7,120
+Phillips,Owyhee Recon,Elko,NV,EL-21,41.608333,-116.845,5450,4.5,420
+Phillips,Owyhee Recon,Elko,NV,EL-22,41.513333,-116.998333,5450,2.9,650
+Phillips,Owyhee Recon,Elko,NV,EL-24,41.838333,-116.63,5295,5.7,518
+Phillips,Owyhee Recon,Elko,NV,EL-25,41.718333,-116.875,5240,6.7,671
+Phillips,Owyhee Recon,Elko,NV,EL-26,41.815,-116.953333,5250,3.3,920
+Phillips,Owyhee Recon,Elko,NV,EL-27,41.543333,-116.633333,5385,6.4,330
+Phillips,Owyhee Recon,Elko,NV,EL-28,41.536667,-116.86,5320,6.1,390
+Phillips,Owyhee Recon,Elko,NV,EL-29,41.611667,-116.85,5260,3.9,180
+Phillips,Owyhee Recon,Elko,NV,EL-30,41.681667,-116.976667,5430,2.5,400
+Phillips,Owyhee Recon,Elko,NV,EL-31,41.813333,-116.976667,5320,1.4,360
+Phillips,Lockwood,Washoe,NV,LO-01,39.51,-119.653333,4400,11.6,105
+GTS,Steamboat Springs,Washoe,NV,SB-01,39.36,-119.74,4720,3.8,500
+GTS,Steamboat Springs,Washoe,NV,SB-11,39.341667,-119.728333,5740,2.6,282
+GTS,Steamboat Springs,Washoe,NV,SB-16,39.333333,-119.763333,5480,3.3,390
+GTS,Steamboat Springs,Washoe,NV,SB-17,39.331667,-119.788333,5120,2.4,371
+GTS,Steamboat Springs,Washoe,NV,SB-1701,39.333333,-119.755,5540,3.1,1880
+GTS,Steamboat Springs,Washoe,NV,SB-21,39.328333,-119.736667,5715,1.7,485
+GTS,Steamboat Springs,Washoe,NV,SB-26,39.318333,-119.75,5800,2.3,315
+GTS,Steamboat Springs,Washoe,NV,SB-31A,39.308333,-119.703333,6420,2,364
+GTS,Steamboat Springs,Washoe,NV,SB-36,39.305,-119.768333,5290,1.4,285
+GTS,Steamboat Springs,Washoe,NV,SB-38,39.291667,-119.735,5560,1.5,500
+Phillips,Southern Pacific,Washoe,NV,SP-36,39.82,-119.921667,4770,0,120
+Phillips,Southern Pacific,Churchill,NV,SP-37,39.838333,-119.92,4880,3.8,290
+Phillips,Tracy,Washoe,NV,TP-01,39.583333,-119.501667,5900,10.5,190
+Phillips,Tracy,Washoe,NV,TP-02,39.573333,-119.518333,4200,3.7,130
+Phillips,Tracy,Washoe,NV,TP-03,39.566667,-119.541667,4300,18,90
+Phillips,Tracy,Washoe,NV,TP-04,39.566667,-119.536667,4300,37,90
+Phillips,Tracy,Washoe,NV,TP-05,39.568333,-119.505,4300,3,110
+Phillips,Tracy,Washoe,NV,TR-01,39.531667,-119.616667,4600,3.4,300
+Phillips,Tracy,Washoe,NV,TR-02,39.566667,-119.548333,4300,5.6,300
+Phillips,Tracy,Washoe,NV,TR-03,39.575,-119.508333,4300,3.9,300
+Phillips,Tracy,Washoe,NV,TR-04,39.576667,-119.511667,4300,6.1,300
+Phillips,Tracy,Washoe,NV,TR-05,39.585,-119.531667,4600,4,300
+Phillips,Tracy,Washoe,NV,TR-06,39.585,-119.49,4800,4.8,300
+Phillips,Tracy,Washoe,NV,TR-07,39.583333,-119.506667,4600,5,300
+Phillips,Tracy,Washoe,NV,TR-08,39.581667,-119.506667,4700,0,200
+Phillips,Virginia Range,Washoe,NV,VR-01,39.336667,-119.595,6500,6,200
+Phillips,Virginia Range,Washoe,NV,VR-02,39.428333,-119.686667,5600,3.5,900
+Phillips,Virginia Range,Washoe,NV,VR-03,39.43,-119.681667,5700,5.2,870
+Phillips,Virginia Range,Washoe,NV,VR-04,39.426667,-119.611667,5500,0,100
+Phillips,Virginia Range,Washoe,NV,VR-05,39.421667,-119.668333,5800,4.2,200
+Phillips,Virginia Range,Washoe,NV,VR-06,39.398333,-119.651667,6150,2.9,260
+Phillips,Virginia Range,Washoe,NV,VR-07,39.403333,-119.668333,6200,4.8,310
+Phillips,Virginia Range,Washoe,NV,VR-08,39.525,-119.691667,5200,2.5,170
+Phillips,Glass Buttes,Lake,OR,GB-05,43.495,-119.013333,4600,10.1,300
+Phillips,McGee,Humboldt,NV,MB-01,41.738333,-118.85,4550,7.2,290
+Phillips,Baltazor,Humboldt,NV,MB-03,41.918333,-118.77,4360,7.9,250
+Phillips,McGee,Humboldt,NV,MB-05,41.848333,-118.866667,4590,1.7,300
+Phillips,McGee,Humboldt,NV,MB-06,41.856667,-118.866667,4420,2.5,300
+Phillips,McGee,Humboldt,NV,MB-10,41.8,-118.875,4820,3,290
+Phillips,McGee,Humboldt,NV,MB-11,41.805,-118.846667,4500,4.6,300
+Phillips,McGee,Humboldt,NV,MB-12,41.815,-118.908333,6000,4.4,290
+Phillips,McGee,Humboldt,NV,MB-13,41.801667,-118.911667,6100,1.7,300
+Phillips,Baltazor,Humboldt,NV,MB-14,41.725,-118.92,4670,3.9,300
+Phillips,McGee,Humboldt,NV,MB-15,41.783333,-118.876667,4900,10,300
+Phillips,Baltazor,Humboldt,NV,MB-21,41.991667,-118.758333,4900,4.6,300
+Phillips,Baltazor,Humboldt,NV,MB-22,41.98,-118.596667,4200,0,115
+Phillips,Baltazor,Humboldt,NV,MB-23,41.99,-118.453333,6600,10.4,300
+Phillips,Baltazor,Humboldt,NV,MB-25,41.768333,-118.848333,4400,6.5,300
+Phillips,Baltazor,Humboldt,NV,MB-26,41.988333,-118.645,4400,3.2,280
+Phillips,Baltazor,Humboldt,NV,MB-27,41.953333,-118.623333,4200,5.9,270
+Phillips,Southern Pacific,Pershing,NV,SP-18,40.156667,-118.595,4360,4.9,300
+Phillips,Southern Pacific,Pershing,NV,SP-68,40.148333,-118.605,4500,7.6,300
+Phillips,Southern Pacific,Pershing,NV,SP-72,40.135,-118.62,4500,3.5,300
+Phillips,Southern Pacific,Pershing,NV,SP-74,40.25,-118.648333,4900,5.3,300
+Phillips,Southern Pacific,Pershing,NV,SP-76,40.208333,-118.628333,4630,8.3,238
+Phillips,Southern Pacific,Pershing,NV,SP-77,40.198333,-118.648333,4830,6.3,300
+Phillips,Glass Buttes,Lake,OR,GB-01,43.578333,-119.933333,4600,12.9,230
+Phillips,Glass Buttes,Lake,OR,GB-02,43.543333,-119.913333,4700,5.2,320
+Phillips,Glass Buttes,Lake,OR,GB-03,43.508333,-119.905,5000,8.6,150
+Phillips,Glass Buttes,Lake,OR,GB-04,43.505,-119.96,4600,4.8,260
+Phillips,Glass Buttes,Lake,OR,GB-06,43.508333,-120.09,4600,7.3,220
+Phillips,Glass Buttes,Lake,OR,GB-07,43.541667,-120.125,4700,10.3,300
+Phillips,Glass Buttes,Lake,OR,GB-08,43.581667,-120.098333,5000,10.4,176
+Phillips,Glass Buttes,Lake,OR,GB-09,43.6,-120.005,4200,10.7,300
+Phillips,Glass Buttes,Lake,OR,GB-11,43.588333,-120.135,4400,5.6,298
+Phillips,Glass Buttes,Deschutes,OR,GB-12,43.615,-120.066667,4200,7.4,195
+Phillips,Glass Buttes,Lake,OR,GB-13,43.596667,-119.928333,4600,4.8,218
+Phillips,Glass Buttes,Harney,OR,GB-14,43.57,-119.886667,4600,0,120
+Phillips,Glass Buttes,Lake,OR,GB-15,43.568333,-119.97,4600,13,130
+Phillips,Glass Buttes,Lake,OR,GB-16,43.546667,-119.99,5000,2.6,165
+Phillips,Glass Buttes,Lake,OR,GB-17,43.575,-120.046667,5000,5.4,235
+Phillips,Glass Buttes,Deschutes,OR,GB-18,43.636667,-119.981667,4400,4.8,160
+Phillips,Glass Buttes,Lake,OR,GB-19,43.57,-120.175,5000,9.2,196
+Phillips,Glass Buttes,Lake,OR,GB-20,43.518333,-120.148333,4575,2.5,200
+Phillips,Glass Buttes,Lake,OR,GB-21,43.503333,-119.908333,5000,5,500
+Phillips,Glass Buttes,Lake,OR,GB-22,43.56,-119.97,5100,6.3,400
+Phillips,Glass Buttes,Lake,OR,GB-ST#1,43.533333,-119.965,5000,9,1982
+Phillips,Glass Buttes,Lake,OR,GB-ST#2,43.56,-119.948333,4800,5,1160
+Phillips,Glass Buttes,Lake,OR,GB-ST#3,43.508333,-119.961667,5000,3.5,840
+Phillips,Glass Buttes,Lake,OR,GB-ST#4,43.545,-120.01,4800,0,1945
+Phillips,Granite Springs,Churchill,NV,GS-02,39.99,-119.345,4880,7.1,300
+Phillips,Fallon NAS,Churchill,NV,Hole-25,39.386667,-118.7,3920,5.3,380
+Phillips,Fallon NAS,Churchill,NV,Hole-26,39.383333,-118.67,3920,9.7,505
+Phillips,Fallon NAS,Churchill,NV,Hole-27,39.445,-118.705,3940,5.4,505
+Phillips,Fallon NAS,Churchill,NV,Hole-28,39.433333,-118.688333,3931,5.7,455
+Phillips,Fallon NAS,Churchill,NV,Hole-29,39.446667,-118.686667,3933,5.5,510
+Phillips,Fallon NAS,Churchill,NV,Hole-31,39.42,-118.73,3932,5.2,500
+Phillips,Fallon NAS,Churchill,NV,Hole-34,39.37,-118.913333,3980,4.8,500
+Phillips,Fallon NAS,Churchill,NV,Hole-35,39.366667,-118.948333,4220,5.3,467
+Phillips,Fallon NAS,Churchill,NV,Hole-36,39.35,-118.918333,4100,5,495
+Phillips,Fallon NAS,Churchill,NV,Hole-38,39.353333,-118.903333,3960,5.2,507
+Phillips,Fallon NAS,Churchill,NV,Mainbase-OH,39.416667,-118.686667,3932,7.6,2025
+Chevron,San Emidio,Washoe,NV,SE-01-77,40.423333,-119.405,4064,0,420
+Chevron,San Emidio,Washoe,NV,SE-02-77,40.42,-119.396667,4170,7.8,492
+Chevron,San Emidio,Washoe,NV,SE-03-77,40.37,-119.398333,4060,10.5,492
+Chevron,San Emidio,Washoe,NV,SE-04-77,40.36,-119.401667,4080,10.4,492
+Chevron,San Emidio,Washoe,NV,SE-05-77,40.36,-119.406667,4050,10.9,420
+Chevron,San Emidio,Washoe,NV,SE-06-77,40.353333,-119.358333,4075,11.5,492
+Chevron,San Emidio,Washoe,NV,SE-07-77,40.35,-119.401667,4180,6.2,417
+Chevron,San Emidio,Washoe,NV,SE-09-77,40.396667,-119.4,4105,0,180
+Chevron,San Emidio,Washoe,NV,SE-10-77,40.401667,-119.405,4045,19.7,210
+Chevron,San Emidio,Washoe,NV,SE-11-77,40.403333,-119.396667,4190,8.3,210
+Chevron,San Emidio,Washoe,NV,SE-13-77,40.406667,-119.4,4093,27.6,210
+Chevron,San Emidio,Washoe,NV,SE-14-77,40.391667,-119.401667,4067,91.5,144
+Chevron,San Emidio,Washoe,NV,SE-15-77,40.391667,-119.398333,4120,13.6,125
+Chevron,San Emidio,Washoe,NV,SE-21-78,40.461667,-119.423333,4060,2.5,495
+Chevron,San Emidio,Washoe,NV,SE-22-78,40.453333,-119.415,4093,3.4,425
+Chevron,San Emidio,Washoe,NV,SE-23-78,40.443333,-119.406667,4120,4.1,500
+Chevron,San Emidio,Washoe,NV,SE-24-78,40.44,-119.41,4070,4.2,500
+Chevron,San Emidio,Washoe,NV,SE-25-78,40.44,-119.413333,4050,4.2,377
+Chevron,San Emidio,Washoe,NV,SE-26-78,40.438333,-119.42,4030,3.6,500
+Chevron,San Emidio,Washoe,NV,SE-27-78,40.356667,-119.391667,4165,5.8,500
+Chevron,San Emidio,Washoe,NV,SE-28-78,40.431667,-119.406667,4040,9.6,415
+Chevron,San Emidio,Washoe,NV,SE-29-78,40.43,-119.4,4120,5.9,500
+Chevron,San Emidio,Washoe,NV,SE-30-78,40.443333,-119.393333,4340,3.3,455
+Chevron,San Emidio,Washoe,NV,SE-31-78,40.445,-119.4,4275,4,266
+Chevron,San Emidio,Washoe,NV,SE-32-78,40.435,-119.401667,4120,6.7,500
+Chevron,San Emidio,Washoe,NV,SE-33-78,40.45,-119.403333,4156,4.5,500
+Chevron,San Emidio,Washoe,NV,SE-34-78,40.456667,-119.41,4125,6.1,475
+Chevron,San Emidio,Washoe,NV,SE-35-78,40.335,-119.393333,4323,4.9,482
+Chevron,San Emidio,Washoe,NV,SE-36-78,40.34,-119.43,4120,5.3,436
+Chevron,San Emidio,Washoe,NV,SE-37-78,40.336667,-119.416667,4267,4.3,500
+Chevron,San Emidio,Washoe,NV,SE-38-78,40.343333,-119.403333,4330,5.9,354
+Chevron,San Emidio,Washoe,NV,SE-39-78,40.366667,-119.391667,4120,5.5,500
+Chevron,San Emidio,Washoe,NV,SE-40-78,40.358333,-119.385,4240,5,500
+Chevron,San Emidio,Washoe,NV,SE-41-78,40.331667,-119.408333,4500,5.3,500
+Chevron,San Emidio,Washoe,NV,SE-42-78,40.388333,-119.395,4170,12.4,490
+Chevron,San Emidio,Washoe,NV,SE-43-78,40.383333,-119.39,4240,3.3,400
+Chevron,San Emidio,Washoe,NV,SE-44-78,40.383333,-119.386667,4310,4.8,370
+Chevron,San Emidio,Washoe,NV,SE-45-78,40.375,-119.395,4103,0,482
+Chevron,San Emidio,Washoe,NV,SE-46-78,40.375,-119.39,4190,6.7,460
+Chevron,San Emidio,Washoe,NV,SE-47-78,40.368333,-119.383333,4230,3.9,360
+Chevron,San Emidio,Washoe,NV,SE-48-78,40.39,-119.388333,4330,5.3,360
+Chevron,San Emidio,Washoe,NV,SE-49-78,40.398333,-119.39,4372,4.2,341
+Chevron,San Emidio,Washoe,NV,SE-51-78,40.413333,-119.391667,4260,9.2,420
+Chevron,San Emidio,Washoe,NV,SE-52-78,40.408333,-119.39,4320,4,320
+Chevron,San Emidio,Washoe,NV,SE-53-78,40.375,-119.385,4280,4.2,246
+Geonomics,San Emidio,Washoe,NV,SE-A-76,40.368333,-119.396667,4075,5.2,500
+Geonomics,San Emidio,Washoe,NV,SE-B-76,40.368333,-119.403333,4044,34.5,177
+Phillips,Southern Pacific,Washoe,NV,SP-01,39.595,-119.416667,4360,3.6,300
+Phillips,Southern Pacific,Washoe,NV,SP-02,39.625,-119.346667,4380,2.9,280
+Phillips,Southern Pacific,Washoe,NV,SP-03,39.643333,-119.401667,4980,1.9,290
+Phillips,Southern Pacific,Washoe,NV,SP-04,39.673333,-119.371667,4540,2.8,300
+Phillips,Southern Pacific,Churchill,NV,SP-05,39.9,-119.095,4800,13.4,300
+Phillips,Southern Pacific,Pershing,NV,SP-06,40.03,-119.153333,4940,5.4,300
+Phillips,Southern Pacific,Pershing,NV,SP-07,40.071667,-118.955,4155,2.5,300
+Phillips,Southern Pacific,Pershing,NV,SP-08,40.055,-119.058333,5215,1.6,250
+Phillips,Southern Pacific,Pershing,NV,SP-12,40.06,-118.73,5260,7.1,300
+Phillips,Southern Pacific,Churchill,NV,SP-13,39.993333,-118.721667,4720,2.1,260
+Phillips,Southern Pacific,Pershing,NV,SP-16,40.273333,-118.753333,5460,4.2,160
+Phillips,Southern Pacific,Pershing,NV,SP-19,40.131667,-118.875,4180,6.1,295
+Phillips,Southern Pacific,Pershing,NV,SP-20,40.178333,-118.818333,4440,3.3,260
+Phillips,Southern Pacific,Pershing,NV,SP-21,40.233333,-118.856667,4085,8.7,170
+Phillips,Fernley,Lyon,NV,SP-22,39.581667,-119.183333,4190,0,90
+Phillips,Southern Pacific,Churchill,NV,SP-23,39.663333,-119.17,4100,5.3,76
+Phillips,Southern Pacific,Washoe,NV,SP-24,39.666667,-119.343333,4230,0,210
+Phillips,Southern Pacific,Churchill,NV,SP-25,39.665,-119.166667,4100,1,233
+Phillips,Southern Pacific,Churchill,NV,SP-28,39.898333,-119.06,4340,3.6,300
+Phillips,Southern Pacific,Pershing,NV,SP-29,40.066667,-118.786667,5000,2,100
+Phillips,Southern Pacific,Churchill,NV,SP-30,39.886667,-119.058333,4650,5.2,300
+Phillips,Southern Pacific,Pershing,NV,SP-39,40.02,-119.218333,5645,2.2,300
+Phillips,Southern Pacific,Pershing,NV,SP-40,40.096667,-118.97,4115,1.6,297
+Phillips,Southern Pacific,Pershing,NV,SP-41,40.03,-118.935,4270,3.8,298
+Phillips,Southern Pacific,Pershing,NV,SP-44,40.116667,-118.891667,4105,5.9,205
+Phillips,Southern Pacific,Pershing,NV,SP-45,40.153333,-118.905,3970,2.7,300
+Phillips,Southern Pacific,Pershing,NV,SP-49,40.218333,-118.835,4265,4.6,280
+Phillips,Southern Pacific,Pershing,NV,SP-58,40.136667,-118.66,4520,3.1,297
+Phillips,Southern Pacific,Pershing,NV,SP-63,40.043333,-118.736667,4920,4.6,300
+Phillips,Southern Pacific,Pershing,NV,SP-64,40.03,-118.74,5040,4.5,300
+Phillips,Southern Pacific,Pershing,NV,SP-67,40.083333,-118.726667,5165,7.2,295
+Phillips,Southern Pacific,Pershing,NV,SP-69,40.171667,-118.646667,4750,3.4,250
+Phillips,Southern Pacific,Pershing,NV,SP-70,40.143333,-118.646667,4500,7,270
+Phillips,Southern Pacific,Pershing,NV,SP-73,40.205,-118.681667,5410,2.6,300
+Phillips,Southern Pacific,Pershing,NV,SP-75,40.233333,-118.68,5160,4.6,207
+Phillips,Southern Pacific,Pershing,NV,SP-81,40.263333,-118.68,5395,2.8,295
+GEO Operator,Surprise Valley,Modoc,CA,SV-01,41.621667,-120.035,4900,10.2,2010
+GEO Operator,Surprise Valley,Modoc,CA,SV-02,41.741667,-120.075,4470,4.8,2010
+Phillips,Trinity Mountains,Pershing,NV,T-06,40.2,-118.836667,4300,7.2,250
+Phillips,Trinity Mountains,Churchill,NV,T-105,39.988333,-119.03,4750,8,600
+Phillips,Granite Springs,Pershing,NV,T-12,40.078333,-119.023333,5600,3.1,300
+Phillips,Trinity Mountains,Churchill,NV,T-123,39.981667,-118.965,4600,0.8,260
+Phillips,Trinity Mountains,Pershing,NV,T-135,40.208333,-118.871667,4100,5,300
+Phillips,Trinity Mountains,Pershing,NV,T-136,40.206667,-118.9,3950,2.8,300
+Phillips,Trinity Mountains,Pershing,NV,TM-103,40.023333,-119.021667,4790,5.3,520
+Phillips,Trinity Mountains,Pershing,NV,TM-104,40.013333,-119.015,4790,7.3,620
+Phillips,Trinity Mountains,Pershing,NV,TM-108,39.996667,-119.191667,5100,4,210
+Phillips,Adobe Valley,Pershing,NV,TM-45,40.23,-118.951667,3850,5.9,300
+Phillips,Adobe Valley,Pershing,NV,TM-47,40.268333,-118.921667,3850,3.7,300
+Phillips,Adobe Valley,Pershing,NV,TM-49,40.226667,-118.953333,3850,2.7,300
+Phillips,Adobe Valley,Pershing,NV,TM-50,40.226667,-118.83,5000,5.7,300
+Phillips,Trinity Mountains,Churchill,NV,TM-58,39.985,-119.043333,4710,8.9,600
+Phillips,Trinity Mountains,Churchill,NV,TM-59,39.991667,-119.006667,4600,7.1,500
+Phillips,Trinity Mountains,Pershing,NV,TM-62,40.12,-118.98,3900,2.1,960
+Phillips,Trinity Mountains,Washoe,NV,TM-66,39.9,-119.215,5500,20.7,150
+Phillips,Trinity Mountains,Pershing,NV,TM-73,40.011667,-119.086667,5420,1.1,300
+Phillips,Fallon NAS,Churchill,NV,Well-0,39.408333,-118.701667,3930,4.3,1800
+Chevron,Fox Mountain,Washoe,NV,X,41.016667,-119.56,7000,0,3940
+Earth Power,Baltazor,Humboldt,NV,1500-1,41.925,-118.728333,5218,6,1581
+Earth Power,McGee,Humboldt,NV,1500-2,41.805,-118.845,4610,5,1680
+Earth Power,Baltazor,Humboldt,NV,B1500-2,41.918333,-118.728333,4250,10,1487
+Phillips,Dyke Hot Springs,Humboldt,NV,D-01,41.73,-118.596667,4340,10.4,300
+Phillips,Dyke Hot Springs,Humboldt,NV,D-02,41.686667,-118.491667,4350,3.6,300
+Phillips,Dyke Hot Springs,Humboldt,NV,D-03,41.648333,-118.466667,4190,2.1,300
+Phillips,Dyke Hot Springs,Humboldt,NV,D-04,41.62,-118.528333,4130,2.3,300
+Phillips,Dyke Hot Springs,Humboldt,NV,D-05,41.518333,-118.578333,4085,3.7,280
+Phillips,Dyke Hot Springs,Humboldt,NV,D-06,41.548333,-118.553333,4100,6.1,200
+Phillips,Dyke Hot Springs,Humboldt,NV,D-07,41.645,-118.586667,4200,2.5,300
+Phillips,Dyke Hot Springs,Humboldt,NV,D-08,41.685,-118.556667,4240,3,302
+Phillips,Dyke Hot Springs,Humboldt,NV,D-09,41.718333,-118.566667,4350,7.1,300
+Phillips,Dyke Hot Springs,Humboldt,NV,D-10,41.6,-118.448333,4100,1.6,270
+Phillips,Dyke Hot Springs,Humboldt,NV,D-11,41.563333,-118.456667,4080,1.5,150
+Phillips,Dyke Hot Springs,Humboldt,NV,D-12,41.515,-118.465,4081,7.4,300
+Phillips,Dyke Hot Springs,Humboldt,NV,D-13,41.76,-118.481667,4420,3.6,198
+Phillips,Dyke Hot Springs,Humboldt,NV,D-14,41.758333,-118.553333,4470,4.8,300
+Phillips,Dyke Hot Springs,Humboldt,NV,D-15,41.576667,-118.503333,4085,4.1,300
+Phillips,Baltazor,Humboldt,NV,MB-02,41.88,-118.756667,5190,7,260
+Phillips,Baltazor,Humboldt,NV,MB-04,41.895,-118.703333,4250,1.9,280
+Phillips,McGee,Humboldt,NV,MB-07,41.853333,-118.69,4315,3,270
+Phillips,McGee,Humboldt,NV,MB-08,41.83,-118.841667,4380,2.8,210
+Phillips,Baltazor,Humboldt,NV,MB-09,41.835,-118.781667,4260,4.8,300
+Phillips,Howard,Humboldt,NV,MB-16,41.706667,-118.496667,4310,2.1,310
+Phillips,Howard,Humboldt,NV,MB-17,41.675,-118.45,4450,3.5,300
+Phillips,Dyke Hot Springs,Humboldt,NV,MB-18,41.553333,-118.556667,4610,6,260
+Phillips,Baltazor,Humboldt,NV,MB-19,41.51,-118.723333,4710,7.1,260
+Phillips,Baltazor,Humboldt,NV,MB-20,41.918333,-118.73,4250,16,80
+Phillips,Baltazor,Humboldt,NV,MB-24,41.79,-118.748333,4300,3.2,290
+Chevron,Wilson Hot Springs,Lyon,NV,W-22,38.796667,-119.168333,4820,9.3,500
+Chevron,Wilson Hot Springs,Lyon,NV,W-23,38.796667,-119.161667,4795,6,487
+Chevron,Wilson Hot Springs,Lyon,NV,W-24,38.805,-119.173333,4780,7.4,423
+Chevron,Wilson Hot Springs,Lyon,NV,W-25,38.808333,-119.165,4720,3.3,493
+Chevron,Wilson Hot Springs,Lyon,NV,W-26,38.81,-119.168333,4700,7.7,497
+Chevron,Wilson Hot Springs,Lyon,NV,W-27,38.823333,-119.181667,4575,6.9,460
+Chevron,Wilson Hot Springs,Lyon,NV,W-28,38.751667,-119.185,5400,5,451
+Chevron,Wilson Hot Springs,Lyon,NV,W-29,38.743333,-119.186667,5440,2.1,492
+Chevron,Wilson Hot Springs,Lyon,NV,W-30,38.75,-119.168333,5520,6.2,490
+Chevron,Wilson Hot Springs,Lyon,NV,W-32,38.736667,-119.173333,5720,2.5,492
+Chevron,Wilson Hot Springs,Lyon,NV,W-39,38.82,-119.18,4880,13,493
+Chevron,Wilson Hot Springs,Lyon,NV,W-40,38.816667,-119.19,5000,21.8,220
+Phillips,Silver Peak,Esmeralda,NV,SPk-05,37.813333,-117.675,5180,3.1,283
+Phillips,Esmeralda Co.,Esmeralda,NV,E-01,38.303333,-117.815,5450,2.2,100
+Phillips,Esmeralda Co.,Esmeralda,NV,E-02,38.285,-117.836667,5640,2.4,500
+Phillips,Smith Creek Valley,Lander,NV,LA-10,39.12,-117.726667,6300,2.1,240
+Phillips,Andian Well,Nye,NV,NY-01,38.695,-117.823333,5600,2.8,328
+Phillips,Big Smokey,Nye,NV,NY-02,38.426667,-117.261667,5650,2.9,250
+Phillips,Ione Valley,Nye,NV,NY-03,38.72,-117.71,5790,2.3,308
+Phillips,Paradise Mts.,Nye,NV,NY-04,38.778333,-117.785,7080,2.5,170
+Phillips,Nye County,Nye,NV,NY-05,38.813333,-117.661667,6100,3,130
+Phillips,Brunton Pass,Nye,NV,NY-07,38.88,-117.82,6500,1.9,860
+Phillips,Brunton Pass,Nye,NV,NY-08,38.87,-117.756667,6560,1.8,710
+Phillips,Ione Valley,Nye,NV,NY-09,39.058333,-117.743333,6475,4,500
+Phillips,Ralston,Esmeralda,NV,R-01,37.548333,-117.203333,5060,2.8,500
+Phillips,Ralston,Esmeralda,NV,R-02,37.543333,-117.17,5120,4.2,460
+Phillips,Ralston,Esmeralda,NV,R-03,37.558333,-117.168333,5110,3.4,390
+Phillips,Ralston,Esmeralda,NV,R-04,37.585,-117.136667,4870,3.8,300
+Phillips,Ralston,Esmeralda,NV,R-05,37.555,-117.105,4760,4.7,70
+Phillips,Ralston,Esmeralda,NV,R-06,37.523333,-117.148333,4760,3.2,290
+Phillips,Ralston,Esmeralda,NV,R-07,37.538333,-117.183333,4950,5.6,260
+Phillips,Ralston,Esmeralda,NV,R-08,37.568333,-117.208333,5140,3.8,220
+Phillips,Silver Peak,Esmeralda,NV,SPk-01,37.738333,-117.658333,4500,4.3,255
+Phillips,Silver Peak,Esmeralda,NV,SPk-02,37.818333,-117.586667,4316,1.6,280
+Phillips,Silver Peak,Esmeralda,NV,SPk-03,37.78,-117.638333,4350,39.3,130
+Phillips,Silver Peak,Esmeralda,NV,SPk-04,37.81,-117.64,4600,7,260
+Phillips,Silver Peak,Esmeralda,NV,SPk-06,37.83,-117.555,4280,11.9,302
+Phillips,Silver Peak,Esmeralda,NV,SPk-07,37.835,-117.606667,4520,2.7,200
+Phillips,Silver Peak,Esmeralda,NV,SPk-08,37.846667,-117.656667,4870,3.1,287
+Phillips,Silver Peak,Esmeralda,NV,SPk-09,37.878333,-117.675,4920,4.7,305
+Phillips,Silver Peak,Esmeralda,NV,SPk-10,37.905,-117.665,5200,8.7,240
+Phillips,Silver Peak,Esmeralda,NV,SPk-11,37.928333,-117.73,4850,4.9,300
+Phillips,Silver Peak,Esmeralda,NV,SPk-12,37.893333,-117.723333,5050,3.9,240
+Phillips,Silver Peak,Esmeralda,NV,SPk-13,37.7,-117.663333,4330,4.7,305
+Phillips,Silver Peak,Esmeralda,NV,SPk-14,37.863333,-117.735,5440,4.7,280
+Phillips,Silver Peak,Esmeralda,NV,SPk-15,37.858333,-117.78,5920,4.7,190
+Phillips,Silver Peak,Esmeralda,NV,SPk-16,37.905,-117.773333,5000,3.2,200
+Phillips,Silver Peak,Esmeralda,NV,SPk-17,37.946667,-117.691667,4800,4.4,300
+Phillips,Brunton Pass,Nye,NV,Uranium Hole,38.913333,-117.743333,6500,3.9,200
+Chevron,Wilson Hot Springs,Lyon,NV,12Rd,38.758333,-119.148333,5220,13.8,472
+Phillips,Aurora,Mineral,NV,Aurora,38.351667,-118.816667,6800,12,1741
+Magma Power,Fish Lake Valley,Esmeralda,NV,FL-55-10,37.868333,-117.968333,4733,4,1000
+Magma Power,Fish Lake Valley,Esmeralda,NV,FL-55-15,37.853333,-117.966667,4733,5,1010
+Magma Power,Fish Lake Valley,Esmeralda,NV,FL-75-09,37.868333,-117.978333,4785,5,760
+Magma Power,Fish Lake Valley,Esmeralda,NV,FL-88-16,37.848333,-117.976667,4710,6,600
+Magma Power,Fish Lake Valley,Esmeralda,NV,FLP-1,37.921667,-117.99,5300,4,2453
+Phillips,Hawthorne Golf Course,Mineral,NV,HAW-GC,38.51,-118.678333,5000,2.1,700
+Phillips,Fallon NAS,Churchill,NV,Hole-20,39.171667,-118.736667,3900,4.8,475
+Phillips,Fallon NAS,Churchill,NV,Hole-21,39.155,-118.736667,4000,4.9,450
+Phillips,Fallon NAS,Churchill,NV,Hole-22,39.186667,-118.736667,3920,5.1,505
+Phillips,Fallon NAS,Churchill,NV,Hole-39,39.148333,-118.735,4000,3.4,555
+Phillips,Fallon NAS,Churchill,NV,Hole-40,39.143333,-118.715,3941,3.8,555
+Phillips,Aurora,Mineral,NV,M-15,38.35,-118.731667,7000,0,620
+Phillips,Aurora,Mineral,NV,M-16,38.34,-118.855,6800,0,630
+Phillips,Aurora,Mineral,NV,PS-09,38.361667,-118.771667,7000,9,390
+Phillips,Aurora,Mineral,NV,PS-10,38.368333,-118.78,6900,4.5,700
+Phillips,Aurora,Mineral,NV,PS-11,38.383333,-118.8,6900,0,598
+Phillips,Aurora,Mineral,NV,PS-12,38.368333,-118.8,6800,1.9,340
+Phillips,Aurora,Mineral,NV,PS-13,38.375,-118.811667,6700,0,444
+Phillips,Aurora,Mineral,NV,PS-14,38.37,-118.8,6800,0,480
+Phillips,Aurora,Mineral,NV,ST-3,38.368333,-118.808333,6600,7,750
+Chevron,Wilson Hot Springs,Lyon,NV,W-01-34Rd,38.778333,-119.171667,4990,28.7,2000
+Chevron,Wilson Hot Springs,Lyon,NV,W-01-35,38.773333,-119.153333,5030,4.3,500
+Chevron,Wilson Hot Springs,Lyon,NV,W-02,38.778333,-119.17,5150,11.1,461
+Chevron,Wilson Hot Springs,Lyon,NV,W-02A,38.77,-119.16,4975,7.6,105
+Chevron,Wilson Hot Springs,Lyon,NV,W-06A,38.761667,-119.163333,5280,15.9,880
+Chevron,Wilson Hot Springs,Lyon,NV,W-08-RD,38.771667,-119.176667,5165,28.8,500
+Chevron,Wilson Hot Springs,Lyon,NV,W-09,38.765,-119.173333,5340,20.4,105
+Chevron,Wilson Hot Springs,Lyon,NV,W-10,38.751667,-119.176667,5420,18.2,105
+Chevron,Wilson Hot Springs,Lyon,NV,W-18,38.786667,-119.166667,4960,18.3,100
+Chevron,Wilson Hot Springs,Lyon,NV,W-20,38.77,-119.158333,5160,9.6,102
+Chevron,Wilson Hot Springs,Lyon,NV,W-21,38.793333,-119.17,4960,18.4,500
+Chevron,Wilson Hot Springs,Lyon,NV,W-03,38.783333,-119.143333,4920,3,120
+Chevron,Wilson Hot Springs,Lyon,NV,W-04,38.766667,-119.128333,5160,4.8,105
+Chevron,Wilson Hot Springs,Lyon,NV,W-05,38.765,-119.146667,5140,8.8,105
+Chevron,Wilson Hot Springs,Lyon,NV,W-12,38.758333,-119.148333,5220,15.4,105
+Chevron,Wilson Hot Springs,Lyon,NV,W-14,38.77,-119.138333,5120,7.2,105
+Chevron,Wilson Hot Springs,Lyon,NV,W-15,38.781667,-119.126667,5000,5.8,104
+Chevron,Wilson Hot Springs,Lyon,NV,W-16,38.775,-119.126667,5040,6.1,105
+Chevron,Wilson Hot Springs,Lyon,NV,W-17,38.77,-119.115,5080,3.2,105
+Chevron,Wilson Hot Springs,Lyon,NV,W-33,38.753333,-119.14,5360,10.8,494
+Chevron,Wilson Hot Springs,Lyon,NV,W-35,38.76,-119.148333,5140,9.9,492
+Chevron,Wilson Hot Springs,Lyon,NV,W-37,38.798333,-119.16,4920,4.8,420
+Phillips,Aurora,Mineral,NV,WW-01,38.383333,-118.761667,7100,4.5,920
+Phillips,Aurora,Mineral,NV,WW-02,38.351667,-118.746667,7100,0,700
+Phillips,Aurora,Mineral,NV,WX-02,38.381667,-118.768333,7100,14.7,500
+Phillips,Aurora,Mineral,NV,WX-05,38.39,-118.761667,7100,0,480
+Phillips,Aurora,Mineral,NV,WX-08,38.39,-118.75,7400,1,410
+Phillips,Aurora,Mineral,NV,WX-20,38.391667,-118.763333,7200,0,460
+Phillips,Aurora,Mineral,NV,WX-21,38.388333,-118.763333,7100,0,520
+Phillips,Sevier Blackrock,Juab,UT,SB-ST-1,39.041667,-112.768333,4620,0,1555
+Phillips,Sevier Blackrock,Juab,UT,SB-ST-2,39.155,-112.538333,4610,3.5,1713
+Phillips,Drum Mts.,Juab,UT,T-100,39.616667,-113.283333,4400,5.9,315
+Phillips,Drum Mts.,Juab,UT,T-101,39.546667,-113.256667,4800,10.8,315
+Phillips,Drum Mts.,Juab,UT,T-102,39.568333,-113.176667,5000,12.4,489
+Phillips,Drum Mts.,Juab,UT,T-103,39.691667,-113.236667,4400,10.6,210
+Phillips,Drum Mts.,Juab,UT,T-104,39.686667,-113.185,5100,6.9,503
+Phillips,Drum Mts.,Juab,UT,T-106,39.606667,-113.155,5000,8.4,504
+Phillips,Drum Mts.,Juab,UT,T-107,39.636667,-113.136667,5100,2.5,315
+Phillips,Drum Mts.,Juab,UT,T-108,39.628333,-113.121667,5100,2.5,315
+Phillips,Drum Mts.,Juab,UT,T-109,39.691667,-113.111667,5300,2.7,497
+Phillips,Drum Mts.,Juab,UT,T-111,39.611667,-113.063333,5200,4.9,315
+Phillips,Drum Mts.,Juab,UT,T-113,39.585,-113.09,5400,2.9,315
+Phillips,Drum Mts.,Millard,UT,T-114,39.52,-113.066667,5800,9.9,315
+Phillips,Drum Mts.,Juab,UT,T-115,39.535,-113.09,5600,7.5,503
+Phillips,Drum Mts.,Millard,UT,T-116,39.51,-113.116667,5600,10,503
+Phillips,Drum Mts.,Juab,UT,T-117,39.58,-113.17,5700,10.7,499
+Phillips,Drum Mts.,Juab,UT,T-118,39.568333,-113.213333,5500,7.7,475
+Phillips,Drum Mts.,Juab,UT,T-119,39.595,-113.208333,5200,9.4,505
+Phillips,Drum Mts.,Millard,UT,T-43,39.516667,-113.015,5800,13.8,316
+Phillips,Drum Mts.,Millard,UT,T-44,39.513333,-113.025,6000,2.5,316
+Phillips,Drum Mts.,Millard,UT,T-45,39.453333,-113.095,5800,4.7,316
+Phillips,Drum Mts.,Millard,UT,T-46,39.47,-113.016667,5400,1.4,316
+Phillips,Drum Mts.,Millard,UT,T-47,39.381667,-113.02,5100,5.3,507
+Phillips,Drum Mts.,Millard,UT,T-48,39.378333,-112.911667,5100,2.1,316
+Phillips,Drum Mts.,Millard,UT,T-49,39.413333,-112.9,4800,0.9,316
+Phillips,Drum Mts.,Millard,UT,T-50,39.438333,-112.96,5000,1.2,505
+Phillips,Drum Mts.,Millard,UT,T-51,39.46,-112.918333,5100,1.4,315
+Phillips,Drum Mts.,Millard,UT,T-52,39.508333,-112.953333,6100,3.9,314
+Phillips,Drum Mts.,Millard,UT,T-53,39.503333,-112.888333,5500,1.3,315
+Phillips,Drum Mts.,Millard,UT,T-56,39.555,-113.275,5000,8.7,312
+Phillips,Drum Mts.,Millard,UT,T-57,39.555,-113.18,5200,8.2,315
+Phillips,Drum Mts.,Millard,UT,T-58,39.54,-113.133333,5700,10.8,315
+Phillips,Drum Mts.,Millard,UT,T-59,39.528333,-113.235,5250,9,315
+Phillips,Drum Mts.,Millard,UT,T-60,39.486667,-113.22,5200,4.6,315
+Phillips,Drum Mts.,Millard,UT,T-61,39.488333,-113.178333,5300,7.3,505
+Phillips,Drum Mts.,Millard,UT,T-62,39.488333,-113.126667,5250,11.2,315
+Phillips,Drum Mts.,Millard,UT,T-63,39.433333,-113.213333,5100,2.4,315
+Phillips,Drum Mts.,Millard,UT,T-64,39.441667,-113.151667,5200,7.5,315
+Phillips,Drum Mts.,Millard,UT,T-65,39.39,-113.156667,5300,4.2,315
+Phillips,Drum Mts.,Millard,UT,T-66,39.408333,-113.053333,5100,4.4,315
+Phillips,Drum Mts.,Millard,UT,T-67,39.358333,-113.043333,5200,3.8,315
+Phillips,Drum Mts.,Juab,UT,T-71,39.585,-113.156667,5400,13.5,315
+Phillips,Drum Mts.,Juab,UT,T-72,39.583333,-113.246667,5000,7,315
+Phillips,Drum Mts.,Juab,UT,T-73,39.575,-113.306667,5000,9.2,315
+Phillips,Drum Mts.,Millard,UT,T-74,39.54,-113.306667,5100,3.3,315
+Phillips,Drum Mts.,Juab,UT,T-75,39.515,-113.283333,4800,3.8,315
+Phillips,Drum Mts.,Millard,UT,T-76,39.563333,-113.293333,4700,5.7,315
+Phillips,Drum Mts.,Millard,UT,T-77,39.581667,-113.223333,4500,13.5,503
+Phillips,Drum Mts.,Millard,UT,T-78,39.565,-113.203333,4600,11.6,315
+Phillips,Drum Mts.,Juab,UT,T-79,39.565,-113.135,5200,9.6,315
+Phillips,Drum Mts.,Juab,UT,T-80,39.548333,-113.11,5200,7,315
+Phillips,Drum Mts.,Juab,UT,T-81,39.535,-113.078333,6000,7,505
+Phillips,Drum Mts.,Millard,UT,T-82,39.525,-113.131667,5800,9.1,315
+Phillips,Drum Mts.,Juab,UT,T-83,39.535,-113.17,5200,6.7,505
+Phillips,Drum Mts.,Millard,UT,T-84,39.501667,-113.165,5100,9,315
+Phillips,Drum Mts.,Juab,UT,T-85,39.593333,-113.25,5200,4.6,315
+Phillips,Drum Mts.,Juab,UT,T-86,39.568333,-113.263333,5100,10.8,505
+Phillips,Drum Mts.,Millard,UT,T-87,39.461667,-113.205,5050,3.2,315
+Phillips,Drum Mts.,Millard,UT,T-88,39.436667,-113.176667,5100,2.4,315
+Phillips,Drum Mts.,Millard,UT,T-89,39.446667,-113.125,5200,5.6,313
+Phillips,Drum Mts.,Millard,UT,T-91,39.415,-113.173333,5200,2.1,315
+Phillips,Drum Mts.,Millard,UT,T-92,39.49,-113.153333,5300,12.3,315
+Phillips,Drum Mts.,Millard,UT,T-93,39.49,-113.105,5200,7.8,503
+Phillips,Drum Mts.,Juab,UT,T-94,39.59,-113.12,5250,9.8,505
+Phillips,Drum Mts.,Juab,UT,T-95,39.533333,-113.195,5300,7.7,315
+Phillips,Drum Mts.,Juab,UT,T-96,39.685,-113.36,4700,5.8,315
+Phillips,Drum Mts.,Juab,UT,T-97,39.6,-113.335,4600,9,315
+Phillips,Drum Mts.,Juab,UT,T-98,39.59,-113.311667,4400,10.3,503
+Phillips,Drum Mts.,Juab,UT,T-99,39.601667,-113.293333,4400,11.1,315
+Phillips,Drum Mts.,Millard,UT,T-MX-60A,39.503333,-113.231667,5400,5.4,1220
+Phillips,Drum Mts.,Millard,UT,T-MX-67A,39.305,-112.998333,4900,5.1,195
+Phillips,Drum Mts.,Millard,UT,T-MX-67B,39.31,-112.97,4900,3.6,190
+Phillips,Drum Mts.,Millard,UT,T-MX-67C,39.316667,-112.896667,5000,4.1,138
+Phillips,Tule MX,Juab,UT,TV-01,39.346667,-113.463333,4450,5.7,150
+Phillips,Tule MX,Juab,UT,TV-02,39.345,-113.45,4450,9,200
+Phillips,Tule MX,Juab,UT,TV-03,39.35,-113.431667,4450,3.2,160
+Phillips,Tule MX,Juab,UT,TV-04,39.49,-113.576667,4400,1.6,180
+Phillips,Tule MX,Juab,UT,TV-05,39.458333,-113.541667,4500,0,97
+Phillips,Tule MX,Juab,UT,TV-06,39.376667,-113.638333,4800,0,200
+Phillips,Tule MX,Juab,UT,TV-07,39.363333,-113.601667,4600,1.2,155
+Phillips,Tule MX,Juab,UT,TV-08,39.3,-113.548333,4400,5.9,200
+Phillips,Tule MX,Juab,UT,TV-09,39.286667,-113.52,4600,11.4,200
+Phillips,Tule MX,Juab,UT,TV-10,39.255,-113.446667,4700,18.2,190
+Phillips,Tule MX,Juab,UT,TV-11,39.218333,-113.465,4600,4.8,190
+Phillips,Tule MX,Juab,UT,TV-12,39.173333,-113.501667,4550,0.9,155
+Phillips,Tule MX,Juab,UT,TV-14,39.42,-113.403333,4550,1.4,200
+Phillips,Tule MX,Millard,UT,TV-15,39.313333,-113.565,4600,12.5,180
+Phillips,Tule MX,Millard,UT,TV-16,39.226667,-113.565,4900,1.5,152
+Phillips,Tule MX,Juab,UT,TV-17,39.196667,-113.481667,4600,0.2,200

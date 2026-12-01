@@ -1,0 +1,59 @@
+# Petrel well tops
+# Unit in X and Y direction: m
+# Unit in depth: ft
+VERSION 2
+BEGIN HEADER
+X
+Y
+Z
+TWT picked
+TWT auto
+Geological age
+MD
+Type
+Surface
+Well
+Interpreter
+Confidence factor
+Dip angle
+Dip azimuth
+Missing
+TVT
+TST
+TVT zone
+TST zone
+Observation number
+Used by dep.conv.
+Used by geo mod
+Zone log
+Edited by user
+Symbol
+Locked to fault
+END HEADER
+574198.00 4630899.00 -4412.00 -999   -999   -999   11156.00 Horizon "Frontier Formation" "WB13" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+575813.00 4630906.00 -4358.00 -999   -999   -999   11100.00 Horizon "Frontier Formation" "WB14" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+575915.00 4626110.00 -4437.00 -999   -999   -999   11026.00 Horizon "Frontier Formation" "WB16" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+577443.00 4629302.00 -4388.00 -999   -999   -999   11050.00 Horizon "Frontier Formation" "WB17" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+572615.00 4629293.00 -4447.00 -999   -999   -999   11070.00 Horizon "Frontier Formation" "WB21" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+577531.00 4626077.00 -4447.00 -999   -999   -999   11040.00 Horizon "Frontier Formation" "WB23" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+571072.00 4622807.00 -4506.00 -999   -999   -999   11065.00 Horizon "Frontier Formation" "WB35" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+572686.00 4622865.00 -5092.00 -999   -999   -999   11750.00 Horizon "Frontier Formation" "WB37" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+575888.00 4624485.00 -4584.00 -999   -999   -999   11194.00 Horizon "Frontier Formation" "WB41" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+574286.00 4622876.00 -4407.00 -999   -999   -999   11004.00 Horizon "Frontier Formation" "WB44" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+574825.00 4626677.00 -4276.00 -999   -999   -999   10892.00 Horizon "Frontier Formation" "WB51" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+576419.00 4626625.00 -4293.50 -999   -999   -999   10824.00 Horizon "Frontier Formation" "WB52" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+576346.00 4631436.00 -4208.00 -999   -999   -999   10987.00 Horizon "Frontier Formation" "WB56" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+578042.00 4629897.00 -4298.50 -999   -999   -999   10898.00 Horizon "Frontier Formation" "WB59" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+573828.00 4629297.00 -4360.00 -999   -999   -999   11084.00 Horizon "Frontier Formation" "WB6" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+576430.00 4625103.00 -4333.00 -999   -999   -999   10926.00 Horizon "Frontier Formation" "WB61" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+574870.00 4625070.00 -4323.00 -999   -999   -999   10927.00 Horizon "Frontier Formation" "WB62" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+573208.00 4629886.00 -4254.00 -999   -999   -999   10988.00 Horizon "Frontier Formation" "WB63" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+577022.00 4630920.00 -4359.00 -999   -999   -999   11084.00 Horizon "Frontier Formation" "WB8" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+572658.00 4626075.00 -4370.50 -999   -999   -999   11061.00 Horizon "Frontier Formation" "WB9" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+574825.00 4626677.00 -5002.00 -999   -999   -999   11618.00 Horizon "Mowry Formation" "WB51" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+576419.00 4626625.00 -4992.50 -999   -999   -999   11523.00 Horizon "Mowry Formation" "WB52" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+576346.00 4631436.00 -4919.00 -999   -999   -999   11698.00 Horizon "Mowry Formation" "WB56" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+578042.00 4629897.00 -4990.50 -999   -999   -999   11590.00 Horizon "Mowry Formation" "WB59" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+576430.00 4625103.00 -5025.00 -999   -999   -999   11618.00 Horizon "Mowry Formation" "WB61" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+574870.00 4625070.00 -5049.00 -999   -999   -999   11653.00 Horizon "Mowry Formation" "WB62" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      
+573208.00 4629886.00 -4998.00 -999   -999   -999   11732.00 Horizon "Mowry Formation" "WB63" "lstright" -999   -999   -999   -999   -999   -999   -999   -999   -999   TRUE   TRUE   -999   FALSE  0      0      

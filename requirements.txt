@@ -1,4 +1,6 @@
 jupyterlab
+ipykernel
+matplotlib-inline
 numpy
 pandas
 matplotlib
